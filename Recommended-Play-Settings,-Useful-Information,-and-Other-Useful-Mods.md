@@ -1,4 +1,4 @@
-#Recommended Play Settings and Other Useful Mods#
+# Recommended Play Settings and Other Useful Mods
 
 ****
 
