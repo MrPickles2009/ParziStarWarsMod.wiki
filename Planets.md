@@ -8,7 +8,7 @@
 
 ****
 
-Planets are one of the biggest parts of Parzi's Star Wars Mod and every Planet includes it's own unique [[ Structures and Loot ]].  The list of Planets is ever expanding, but below you can find a list of Planets and information about each of the current ones.
+Planets are one of the biggest parts of Parzi's Star Wars Mod and every Planet includes it's own unique [[ Structures ]] and Loot.  The list of Planets is ever expanding, but below you can find a list of Planets and information about each of the current ones.
 
 ****
 
