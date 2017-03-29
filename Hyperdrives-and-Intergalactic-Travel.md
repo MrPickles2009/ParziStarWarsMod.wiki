@@ -34,18 +34,15 @@ When you are in the enlarged single planet screen, you can read a wealth of info
 
 Tatooine Hyperdrive Recipe:
 
-[Link 1](https://i.gyazo.com/d4ba539deedc6f5e78866202c12834a0.png)
 
-[Link 2](https://i.gyazo.com/791583efb66e7f87f11f8eef6d26b85c.png)
-
-[Link 3](https://i.gyazo.com/a851b9f66faeda7a01a53370152a38ef.png)
-
-[Link 4 (Ingots are Rubindum)](https://i.gyazo.com/9e8113a1ec353d022b1310f7ff942701.png)
-
-[Link 5 (Titanium and Chromium make Titanium-Chromium which is what the below ingots and blocks are)](https://i.gyazo.com/e345bef3d31fd9b34ee26522d6b6b16c.png)
-
-[Link 6](https://i.gyazo.com/07c1099350edfba389659b4e53f6465f.png)
-
-[Link 7](https://i.gyazo.com/78767109bd690ef4050e7d762c89a338.png)
+| Name                       | Ingredients                                                                                                                                             | Crafting recipe                                                                                    | Description               |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------- |
+| Titanium-Chromium Dust     | Titanium Dust +<br>Chromium Dust                                                                                                                        | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd1.png"> |                           |
+| Titanium-Chromium Ingot    | Titanium-Chromium Dust +<br>Any [fuel](http://minecraft.gamepedia.com/Fuel)                                                                             | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd2.png"> |                           |
+| Titanium-Chromium Block    | Titanium-Chromium Ingots                                                                                                                                | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd3.png"> |                           |
+| Hyperdrive Motivator       | Rubindum Ingots +<br>Titanium-Chromium Blocks +<br>[Block of Quartz](http://minecraft.gamepedia.com/Block_of_Quartz)                                    | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd4.png"> |                           |
+| Containment Field          | Titanium-Chromium Ingots +<br>[Iron Ingots](http://minecraft.gamepedia.com/Iron_Ingot) +<br>[Eye of Ender](http://minecraft.gamepedia.com/Eye_of_Ender) | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd5.png"> |                           |
+| Hyperdrive Engine          | Containment Field +<br>Hyperdrive Motivator +<br>Titanium-Chromium Ingot                                                                                | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd6.png"> |                           |
+| Tatooine Hyperdrive        | Hyperdrive Engine +<br>[Sand](http://minecraft.gamepedia.com/Sand)                                                                                      | <img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/hd7.png"> | Your ticket to the Galaxy |
 
 ****
