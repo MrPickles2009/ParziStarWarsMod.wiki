@@ -1,4 +1,4 @@
-#The Quest Log#
+# The Quest Log
 
 ****
 
