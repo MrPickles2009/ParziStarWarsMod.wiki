@@ -47,9 +47,9 @@ Recipes are found as blue highlighted links throughout the wiki.
 
 9. [[ Force Powers ]] 
 
-10. [[ Armors ]]    
-     A.) [[ Rebel Armors ]]    
-     B.) [[ Imperial Armors ]]    
+10. [[ Armours ]]    
+     A.) [[ Rebel Armours ]]    
+     B.) [[ Imperial Armours ]]    
      C.) [[ Jedi Robes ]]    
 
 11. [[ Vehicles ]]    
