@@ -1,4 +1,4 @@
-# Armors
+# Armours
 
 ****
 
@@ -8,9 +8,9 @@
 
 There are many different types of armor available for the player to use.  Please see the categories below for more information on each.
 
-[[ Rebel Armors ]]
+[[ Rebel Armours ]]
 
-[[ Imperial Armors ]]
+[[ Imperial Armours ]]
 
 [[ Jedi Robes ]]
 
