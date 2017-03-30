@@ -30,7 +30,7 @@
 <td>See <a href="#Data_values">Data values</a></td>
 </tr>
 <tr>
-<td>Name</td>
+<td><a href="http://minecraft.gamepedia.com/Data_values" title="Data values">Name</a></td>
 <td>See <a href="#Data_values">Data values</a></td>
 </tr>
 </table>
