@@ -1,10 +1,10 @@
-# Imperial Armors
+# Imperial Armours
 
 ****
 
 <table style="width:250px; border:1px solid black; float:right; ">
 <tr>
-<td colspan="2" align="center" font-size="100px"><strong>Armor</strong></td>
+<td colspan="2" align="center" font-size="100px"><strong>Armour</strong></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/ImperialArmours.png"></td>
