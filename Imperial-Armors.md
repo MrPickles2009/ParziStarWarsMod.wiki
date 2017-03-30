@@ -2,6 +2,39 @@
 
 ****
 
+<table style="width:250px; border:1px solid black; float:right; ">
+<tr>
+<td colspan="2" align="center" font-size="100px"><strong>Armor</strong></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="https://raw.githubusercontent.com/MrPickles2009/ParziStarWarsMod/master/Images/ImperialArmours.png"></td>
+</tr>
+<tr>
+<td>Type</td>
+<td>Wearable items</td>
+</tr>
+<tr>
+<td>Durability</td>
+<td>See <a href="#Durability">Durability</a></td>
+</tr>
+<tr>
+<td><a href="/Renewable_resource" title="Renewable resource">Renewable</a></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Stackable</td>
+<td>No</td>
+</tr>
+<tr>
+<td><a href="/Data_values" title="Data values">Data values</a></td>
+<td>See <a href="#Data_values">Data values</a></td>
+</tr>
+<tr>
+<td>Name</td>
+<td>See <a href="#Data_values">Data values</a></td>
+</tr>
+</table>
+
 The Empire demands attention with it's armor plating, contemporary helmet designs, and unconventional colorways.  Definitely a must watch this season.  See below for more info.
 
 ****
