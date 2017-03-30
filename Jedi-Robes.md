@@ -2,7 +2,7 @@
 
 ****
 
-*Jedi Robes are no longer required for Force Powers.  See the [[ Holocron ]] page and the [[ Force Powers ]] page for more information.*
+*Jedi Robes are no longer required for Force Powers.  See the [[ Holocrons ]] page and the [[ Force Powers ]] page for more information.*
 
 ****
 
