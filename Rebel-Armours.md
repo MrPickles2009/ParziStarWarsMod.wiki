@@ -18,7 +18,7 @@
 <td>See <a href="#Durability">Durability</a></td>
 </tr>
 <tr>
-<td><a href="/Renewable_resource" title="Renewable resource">Renewable</a></td>
+<td><a href="http://minecraft.gamepedia.com/Renewable_resource" title="Renewable resource">Renewable</a></td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -26,7 +26,7 @@
 <td>No</td>
 </tr>
 <tr>
-<td><a href="/Data_values" title="Data values">Data values</a></td>
+<td><a href="http://minecraft.gamepedia.com/Data_values" title="Data values">Data values</a></td>
 <td>See <a href="#Data_values">Data values</a></td>
 </tr>
 <tr>
